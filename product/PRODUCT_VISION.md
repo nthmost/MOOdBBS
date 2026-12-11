@@ -25,7 +25,7 @@ MOOdBBS is a RimWorld-inspired mood tracking system with real-world quest mechan
 ## Physical Setup
 
 ### Display Configuration
-- **Multiple screen sizes supported** (like claude-monitor's display modes)
+- **Multiple screen sizes supported** (like claude-hud's display modes)
 - **Primary deployment:** Wall-mounted display in kitchen near mail area
 - **Interaction style:** Walk-up, quick interactions throughout the day
 - **Always-on dashboard** showing current mood, active quests, recent events

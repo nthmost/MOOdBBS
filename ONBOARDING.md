@@ -191,7 +191,7 @@ source venv/bin/activate && python -m pytest tests/
 
 ## Status File Updates
 
-**IMPORTANT**: Update `/Users/nthmost/.claude-monitor/moodbbs.json` during long tasks.
+**IMPORTANT**: Update `/Users/nthmost/.claude-hud/moodbbs.json` during long tasks.
 
 ### When to Update
 - Multi-step tasks (3+ steps)
@@ -202,7 +202,7 @@ source venv/bin/activate && python -m pytest tests/
 
 ### Quick Update Pattern
 ```bash
-cat > /Users/nthmost/.claude-monitor/moodbbs.json << 'EOF'
+cat > /Users/nthmost/.claude-hud/moodbbs.json << 'EOF'
 {
   "task_name": "Brief task description",
   "status": "in_progress",

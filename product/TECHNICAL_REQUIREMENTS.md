@@ -3,7 +3,7 @@
 ## Display Requirements
 
 ### Multi-Size Support
-Following the claude-monitor model, MOOdBBS must support multiple display sizes:
+Following the claude-hud model, MOOdBBS must support multiple display sizes:
 
 #### Tiny Mode (Default)
 - **Target:** Very small displays (e.g., 480x320 or similar)

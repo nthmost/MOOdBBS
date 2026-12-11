@@ -15,12 +15,12 @@ allow_tool_use:
   - tool: Read
     patterns:
       - "/Users/nthmost/projects/git/MOOdBBS/**"
-      - "/Users/nthmost/.claude-monitor/**"
+      - "/Users/nthmost/.claude-hud/**"
 
   - tool: Write
     patterns:
       - "/Users/nthmost/projects/git/MOOdBBS/**"
-      - "/Users/nthmost/.claude-monitor/**"
+      - "/Users/nthmost/.claude-hud/**"
 
   - tool: Edit
     patterns:

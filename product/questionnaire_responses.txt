@@ -8,7 +8,7 @@
   - Will you interact with it standing up, sitting down, walking by?
 
 
-I would like the ability to run this on ANY sized monitor, much like the options available in ~/projects/git/claude-monitor
+I would like the ability to run this on ANY sized monitor, much like the options available in ~/projects/git/claude-hud
 
 I think i'll use it in a dedicated way so that i'll notice it while i'm doing other things.  so, imagine a display mounted to the wall near my mail in my kitchen, with a tiny keyboard just for this also placed somewhere accessible but not blocking anything else.
 

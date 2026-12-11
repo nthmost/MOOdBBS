@@ -108,10 +108,10 @@ MOOdBBS/
 When working on long-running or multi-step tasks in this project, create a task status file for monitoring:
 
 ### Status File Location
-- **Location:** `~/.claude-monitor/moodbbs.json` (or multiple files for parallel tasks)
+- **Location:** `~/.claude-hud/moodbbs.json` (or multiple files for parallel tasks)
 - **Purpose:** Allows external monitoring of Claude Code progress
-- **Monitored by:** The `claude-monitor` tool at `~/projects/git/claude-monitor`
-- **Note:** All projects deposit breadcrumbs in `~/.claude-monitor/` using project-specific filenames
+- **Monitored by:** The `claude-hud` tool at `~/projects/git/claude-hud`
+- **Note:** All projects deposit breadcrumbs in `~/.claude-hud/` using project-specific filenames
 - **Multiple Tasks:** Projects can create multiple JSON files (e.g., `moodbbs_ui.json`, `moodbbs_db.json`) to track parallel operations
 
 ### When to Create Status Files
@@ -163,7 +163,7 @@ When working on long-running or multi-step tasks in this project, create a task 
 # Use the Write tool with file_path and JSON content
 # Example:
 Write(
-    file_path="/Users/nthmost/.claude-monitor/moodbbs.json",
+    file_path="/Users/nthmost/.claude-hud/moodbbs.json",
     content=json.dumps({
         "task_name": "Building MOOdBBS UI Components",
         "status": "in_progress",
@@ -193,7 +193,7 @@ When Claude Code spawns multiple sub-agents or parallelizes work:
 ```python
 # Main orchestration task
 Write(
-    file_path="~/.claude-monitor/moodbbs_main.json",
+    file_path="~/.claude-hud/moodbbs_main.json",
     content=json.dumps({
         "task_name": "Building MOOdBBS MVP",
         "status": "in_progress",
@@ -204,7 +204,7 @@ Write(
 
 # UI build (sub-agent 1)
 Write(
-    file_path="~/.claude-monitor/moodbbs_ui.json",
+    file_path="~/.claude-hud/moodbbs_ui.json",
     content=json.dumps({
         "task_name": "Building UI components",
         "status": "in_progress",
@@ -216,7 +216,7 @@ Write(
 
 # Database setup (sub-agent 2)
 Write(
-    file_path="~/.claude-monitor/moodbbs_db.json",
+    file_path="~/.claude-hud/moodbbs_db.json",
     content=json.dumps({
         "task_name": "Setting up database schema",
         "status": "in_progress",
@@ -236,7 +236,7 @@ Write(
 ### Cleanup
 - Keep the status file until the task is truly finished
 - Status files older than 24 hours are ignored by the monitor
-- You can delete status files from `~/.claude-monitor/` after task completion if desired
+- You can delete status files from `~/.claude-hud/` after task completion if desired
 
 ## MVP Success Criteria
 
